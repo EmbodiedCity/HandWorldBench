@@ -7,9 +7,9 @@
   <meta name="description" content="Compare HandWorldBench model scores across 17 metrics and three embodiments, and submit an open-source model for evaluation.">
   <link rel="icon" href="assets/mark.svg">
   <link rel="stylesheet" href="style.css?v=leaderboard1">
-  <link rel="stylesheet" href="leaderboard.css?v=vpp2">
+  <link rel="stylesheet" href="leaderboard.css?v=lynnreal">
   <script defer src="metric-groups.js"></script>
-  <script defer src="leaderboard.js?v=vpp2b"></script>
+  <script defer src="leaderboard.js?v=lynnreal"></script>
 </head>
 <body class="board-page">
   <header>
@@ -40,6 +40,22 @@
         <div class="news-window">
           <div class="news-feed" tabindex="0" role="region" aria-label="Benchmark updates">
             <ol class="news-list">
+              <li>
+                <time datetime="2026-12-04" title="Leaderboard update">Dec 4, 2026</time>
+                <div class="news-entry">
+                  <h3><a href="#hand-conditioned">LynnReal-Hand joins the Hand-conditioned board</a></h3>
+                  <p>We evaluated two versions of LynnReal-Hand on all 500 cases. LynnReal-Hand-Base ranks #1 among all models and LynnReal-Hand-Fast ranks #2.</p>
+                  <details class="news-copy">
+                    <summary>About this entry</summary>
+                    <dl>
+                      <div><dt>Evaluated checkpoints</dt><dd>LynnReal-Hand-Base (<code>LynnReal-Hand-Base-1.0</code>), full-sequence bidirectional sampling. LynnReal-Hand-Fast (<code>LynnReal-Hand-Fast-preview</code>), three-step causal generation.</dd></div>
+                      <div><dt>Track</dt><dd>Hand-conditioned: task text, the first RGB frame, and hand motion.</dd></div>
+                      <div><dt>Per embodiment</dt><dd>Base is #1 on human hands, simulated hands, and real robot. Fast is #2 on human hands and simulated hands and #3 on real robot, among all 14 models.</dd></div>
+                      <div><dt>Code</dt><dd><a href="https://github.com/LynnReal-AI/LynnReal" target="_blank" rel="noopener noreferrer">LynnReal-AI/LynnReal</a></dd></div>
+                    </dl>
+                  </details>
+                </div>
+              </li>
               <li>
                 <time datetime="2026-11-27" title="Leaderboard update">Nov 27, 2026</time>
                 <div class="news-entry">

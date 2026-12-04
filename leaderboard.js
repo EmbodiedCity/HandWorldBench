@@ -21,6 +21,9 @@ const modelTypes = {
   'JointControlVideo': 'Hand-conditioned',
   'PAM': 'Hand-conditioned',
   'RynnWorld-Teleop': 'Hand-conditioned',
+  // Added Dec 4, 2026: LynnReal-Hand-Base-1.0 and LynnReal-Hand-Fast-preview.
+  'LynnReal-Hand-Base': 'Hand-conditioned',
+  'LynnReal-Hand-Fast': 'Hand-conditioned',
 };
 // Model tracks are filtered views of the same board; 'all' is the default.
 const tracks = {
@@ -411,7 +414,7 @@ table.tBodies[0].onclick = event => {
 
 async function loadScores() {
   try {
-    const response = await fetch('assets/leaderboard.json?v=vpp2');
+    const response = await fetch('assets/leaderboard.json?v=lynnreal');
     if (!response.ok) throw new Error('Score data unavailable');
     scores = await response.json();
     const linked = readHash();
